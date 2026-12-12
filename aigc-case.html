@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="柚子气泡美式的生成式营销视觉练习，含生成、提示词、定向优化和社媒版式。">
+  <title>一口入夏 · 杨子琪</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+  
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <aside class="rail">
+    <div class="rail-top">
+      <a class="identity" href="index.html" aria-label="杨子琪，回到首页">
+        <span class="monogram" aria-hidden="true">琪</span>
+        <span class="identity-name">杨子琪</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="rail-body" aria-expanded="false">项目目录</button>
+    </div>
+    <div class="rail-body" id="rail-body">
+      <nav class="project-directory" aria-label="作品目录">
+        <a href="index.html">精选作品</a>
+        <ul>
+          <li><a href="ganso.html">一颗鸡蛋的真心</a></li>
+          <li><a href="sde.html">邓为 × 钻交所</a></li>
+        </ul>
+        <a href="notes-ganso.html">创作手记</a>
+        <a href="aigc-case.html" aria-current="page">生成式创作实验</a>
+        <a href="workflow.html">工具与工作流</a>
+        <a href="about.html">关于我</a>
+      </nav>
+      
+      <a class="rail-contact" href="mailto:yzzqq0802@163.com">邮件联系</a>
+    </div>
+  </aside>
+  <div class="page">
+    <main class="shell note study" id="main">
+      <header class="note-header">
+        <p class="eyebrow">饮品营销视觉 / 人工智能协作练习</p>
+        <h1>一口入夏</h1>
+        <p class="note-lead">为一杯虚构的柚子气泡美式做夏季视觉。先让人看见冰感、柚子的清爽和咖啡分层，再给品名和文案留出足够空间。</p>
+      </header>
+      <figure class="tonic-kv" aria-label="一口入夏，柚子气泡美式的横版主视觉">
+        <img src="assets/tonic-v2.webp" width="1536" height="1024" alt="右侧一杯分层气泡美式，左侧是浅黄色留白">
+        <div class="tonic-kv-type">
+          <p>夏季饮品提案</p>
+          <strong>一口<br>入夏。</strong>
+          <p>柚子气泡美式</p>
+        </div>
+      </figure>
+      <section class="study-role tonic-tools" aria-labelledby="tonic-tool-heading">
+        <h2 id="tonic-tool-heading">视觉判断</h2>
+        <p>把饮品的冰感和分层作为第一视觉重点，再为品名留出稳定的位置。练习用 Codex 整理画面要求，用 ImageGen 生成和定向编辑，最后单独完成文字排版。</p>
+      </section>
+      <section class="study-chapter" aria-labelledby="iteration-heading">
+        <div class="study-heading">
+          <h2 id="iteration-heading">两轮调整</h2>
+          <p>初稿已经能看清咖啡分层和冰块，但杯子居中，背景和桌面的道具占了排字位置。第二轮保留产品特征，将杯身移到画面右侧，腾出左侧的平整区域。</p>
+        </div>
+        <div class="study-plates">
+          <figure>
+            <button class="frame-open" type="button" data-caption="初稿：居中商品照">
+              <img src="assets/tonic-v1.webp" width="1536" height="1024" alt="居中的柚子气泡美式，周边有柚子片、冰块和背景家具">
+            </button>
+            <figcaption>初稿 · 确定饮品的分层、冰感和暖色基调</figcaption>
+          </figure>
+          <figure>
+            <button class="frame-open" type="button" data-caption="优化稿：右侧产品与左侧排字区">
+              <img src="assets/tonic-v2.webp" width="1536" height="1024" alt="杯子放在右侧，左侧是干净连续的浅黄色背景">
+            </button>
+            <figcaption>优化稿 · 右侧放产品，左侧留排字区</figcaption>
+          </figure>
+        </div>
+        <section class="prompt-record" aria-labelledby="prompt-record-heading">
+          <h2 id="prompt-record-heading">提示词与验收</h2>
+          <p>按两轮实际生成与编辑指令整理的中文版。验收项单独列出，用于对照成图。</p>
+          <div class="prompt-grid">
+            <article class="prompt-card"><h3>初稿提示词</h3><dl><div><dt>任务与输出</dt><dd>为虚构咖啡店的夏季饮品「柚子气泡美式」生成一张横版 3∶2 概念图，采用写实商品摄影。</dd></div><div><dt>主体</dt><dd>画面中只有一只透明直筒高杯。杯底是金色柑橘气泡饮，上方是深色意式浓缩，加入大冰块、细小气泡，杯口放一片薄柚子。</dd></div><div><dt>构图与场景</dt><dd>杯子居中，完整入镜。浅奶黄桌面上放少量柚子切片和散冰，背景为奶黄色，呈现白天的咖啡馆氛围。</dd></div><div><dt>光线与材质</dt><dd>暖色自然光。玻璃边缘、冰块和杯壁冷凝水清晰可见。</dd></div><div><dt>限制</dt><dd>不生成文字、品牌标志、人物或水印。</dd></div></dl><p class="prompt-check">检查看点：杯身完整，咖啡和气泡饮的分层能一眼辨认；这一轮用于确认饮品质感。</p></article>
+            <article class="prompt-card"><h3>编辑提示词</h3><dl><div><dt>任务与输入</dt><dd>以初稿为编辑输入，输出横版 3∶2 的饮品广告主视觉，左侧可排标题。</dd></div><div><dt>保持不变</dt><dd>保留透明直筒杯、上深下浅的分层、大冰块、杯口柚子片和冷凝水，杯身完整入镜。</dd></div><div><dt>指定改动</dt><dd>把杯身中心移到画面宽度约 72% 处，右侧预留至少约 8%。去掉散落的果片、冰块、家具、植物和碎影。</dd></div><div><dt>背景与光线</dt><dd>使用连续的浅奶黄桌面和背景，保留一条向右下方延伸的柔和日照阴影。左侧约 42% 保持均匀、干净，不让道具或阴影进入该区域。</dd></div><div><dt>限制</dt><dd>不生成标题、文字、标志、水印或人物；广告文字后期排版。</dd></div></dl><p class="prompt-check">检查看点：产品特征仍然清楚，左侧可排深色标题，文字不与杯身或投影相撞。</p></article>
+          </div>
+        </section>
+      </section>
+      <section class="study-chapter tonic-social" aria-labelledby="social-heading">
+        <figure class="tonic-social-card" aria-label="柚子气泡美式社媒竖版">
+          <div class="tonic-social-type"><span>柚子气泡美式</span><strong>一口入夏。</strong></div>
+          <img src="assets/tonic-v2.webp" width="1536" height="1024" alt="柚子气泡美式主视觉的竖版裁切">
+          <figcaption>夏季饮品提案</figcaption>
+        </figure>
+        <div class="tonic-social-copy">
+          <h2 id="social-heading">社媒版</h2>
+          <p>横版利用左侧留白排字，竖版把标题移到画面上方，再重新裁切产品图。两种比例采用相同的奶黄底色和黑色标题，让品名与杯身在小屏上仍有明确的阅读顺序。</p>
+        </div>
+      </section>
+      <nav class="note-links" aria-label="继续阅读">
+        <a class="text-link" href="workflow.html">查看工作流</a>
+        <a class="text-link" href="index.html">返回精选作品</a>
+      </nav>
+    </main>
+    <dialog id="viewer" aria-label="查看主视觉">
+      <button class="dialog-close" id="close-viewer" type="button">关闭</button>
+      <figure><img id="full-image" alt=""><figcaption id="full-caption"></figcaption></figure>
+    </dialog>
+  </div>
+</body>
+</html>
